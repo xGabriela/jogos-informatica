@@ -8,11 +8,17 @@ Jogos em português para ensinar informática a crianças de 8 a 15 anos. Funcio
 
 ## Como usar
 
+Para experimentar no navegador: https://xgabriela.github.io/jogos-informatica/
+
+Para usar na sala, sem internet:
+
 1. Abra a página do arquivo do jogo e clique no botão de download.
 2. Copie o arquivo para cada computador. Um pen drive serve.
 3. Abra com dois cliques e use sempre o mesmo navegador em cada máquina.
 
 No Digitador, contas e pontos ficam guardados no navegador de cada computador. Em "Para quem dá aula", salve uma cópia no fim da aula e junte as cópias de vários computadores.
+
+O [guia para quem dá aula](jogos/digitador/GUIA.md) explica o passo a passo.
 
 As cópias têm os apelidos das crianças. Não envie esses arquivos para o repositório.
 
