@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digitador</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<main class="rio" id="rio">
+ <svg class="ondas" id="ondas" viewBox="0 0 1600 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+ <div class="topo">
+  <h1 id="marca"><span id="sapoTitulo" aria-hidden="true"></span>Digitador</h1>
+  <button class="bt" id="sair" hidden>Voltar às fases</button>
+  <span class="espaco"></span>
+  <dl class="placar" id="placar" hidden><div><dt>Acertos</dt><dd id="pAc">0</dd></div><div><dt>Erros</dt><dd id="pEr">0</dd></div><div><dt>Sequência</dt><dd id="pSq">0</dd></div><div><dt>Pontos</dt><dd id="pPt">0</dd></div></dl>
+  <div id="menu"><button class="bt forte" id="trocar"></button><button class="bt" id="verRanking">Ranking</button><button class="bt" id="verMedalhas">Medalhas</button></div>
+  <button class="bt" id="som" aria-pressed="false">Som desligado</button>
+ </div>
+ <section class="inicio" id="inicio"><div class="linha"><div class="niveis" id="niveis" role="group" aria-label="Nível"></div><p id="sub"></p></div><ol class="fases" id="fases"></ol></section>
+ <section id="travessia" hidden><div class="trilha" id="trilha"></div><div class="sapo" id="sapo"></div></section>
+</main>
+<section class="margem">
+ <p class="dica" id="dica" aria-live="polite"></p>
+ <div class="mesa"><div class="mao" id="maoE"></div><div id="teclado"></div><div class="mao" id="maoD"></div></div>
+</section>
+<div class="veu" id="fim" hidden><div class="caixa" role="dialog" aria-labelledby="fimTitulo"><h2 id="fimTitulo"></h2><p id="fimDica"></p><div id="fimEst"></div><p id="fimMed" class="ganhou" hidden></p>
+ <dl><dt>Pontos</dt><dd id="rPt"></dd><dt>Precisão</dt><dd id="rPr"></dd><dt>Erros</dt><dd id="rEr"></dd><dt>Maior sequência</dt><dd id="rSq"></dd><dt>Velocidade</dt><dd id="rVe"></dd></dl>
+ <div class="acoes"><button class="bt" id="fases2">Fases</button><button class="bt" id="repetir">Jogar de novo</button><button class="bt forte" id="seguinte"></button></div></div></div>
+<dialog id="painel"></dialog>
+<div class="veu" id="pausa" hidden><div class="caixa" role="dialog" aria-labelledby="pausaT"><h2 id="pausaT">Pausa</h2><p>O tempo está parado.</p><div class="acoes" style="margin-top:20px"><button class="bt forte" id="continuar">Continuar</button></div></div></div>
+<script>/*JS*/</script>
+</body>
+</html>
